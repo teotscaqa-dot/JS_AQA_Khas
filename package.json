@@ -2,11 +2,9 @@
   "name": "JS_AQA_Khas",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
   "scripts": {
-    "test": "npx playwright test",
-    "api": "npx playwright test --project=api-tests",
-    "test_ui": "npx playwright test --ui"
+    "ui": "npx playwright test --project=e2e-tests",
+    "api": "npx playwright test --project=api-tests"
   },
   "private": true,
   "devDependencies": {

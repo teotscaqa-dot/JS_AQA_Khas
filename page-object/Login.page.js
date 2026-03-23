@@ -11,7 +11,7 @@ export class LoginPage {
         await this.emailField.fill(email);
         await this.passwordField.fill(password);
         await this.loginBtn.click();
-        // await this.page.pause();
         await this.catalogTitle.waitFor();
+        await this.page.waitForURL('/');
     }
 }
