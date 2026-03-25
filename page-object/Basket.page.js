@@ -15,14 +15,8 @@ export class BasketPage {
         this.increasefirstItemItemBtn = page.locator('[id="cart-item-increase-5"]');
     }
 
-    async checkTotalPrice(){
+    async navigateToCheckoutPage() {
         // await this.checkoutBtn.click();
         // await this.page.waitForURL('/checkout');
     }
-
-    async checkoutButtonClick(){
-        await this.checkoutBtn.click();
-        await this.page.waitForURL('/checkout');
-    }
-
 }
